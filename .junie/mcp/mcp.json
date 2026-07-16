@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/meisenbraun/Library/Application Support/Herd/bin/php84",
+            "args": [
+                "/Users/meisenbraun/Sites/cst8259-projects/shopping-cart/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
