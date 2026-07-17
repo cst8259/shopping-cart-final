@@ -23,6 +23,11 @@ class DatabaseSeeder extends Seeder
             'email' => 'test@example.com',
         ]);
 
+        User::factory()->create([
+            'name' => 'Test User 2',
+            'email' => 'test2@example.com',
+        ]);
+
         DB::table('products')->insert([
             ['name' => 'Wireless Headphones', 'description' => 'High-quality noise-canceling wireless headphones with 30-hour battery life', 'price' => 149.99, 'created_at' => now(), 'updated_at' => now()],
             ['name' => 'USB-C Cable', 'description' => 'Fast charging USB-C cable, 6ft length, compatible with all devices', 'price' => 12.99, 'created_at' => now(), 'updated_at' => now()],
